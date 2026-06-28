@@ -1,0 +1,554 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Sankalp Sharma — Software Developer Portfolio</title>
+  <meta name="description" content="Portfolio of Sankalp Sharma — a passionate software developer and B.Tech CS student at GLA University, showcasing projects, skills, and achievements." />
+  <meta name="keywords" content="Sankalp Sharma, software developer, portfolio, web developer, B.Tech CS, GLA University" />
+  <meta name="author" content="Sankalp Sharma" />
+  <link rel="stylesheet" href="index.css" />
+  <!-- Favicon -->
+  <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>⚡</text></svg>" />
+</head>
+<body>
+
+  <!-- ====== Animated Background ====== -->
+  <div class="bg-orbs">
+    <div class="bg-orb"></div>
+    <div class="bg-orb"></div>
+    <div class="bg-orb"></div>
+  </div>
+  <div class="grid-overlay"></div>
+
+  <!-- ====== Navigation ====== -->
+  <nav class="navbar" id="navbar">
+    <div class="container">
+      <a href="#hero" class="nav-logo">
+        <span class="logo-symbol">S</span>
+        <span>Sankalp</span>
+      </a>
+
+      <div class="nav-links" id="navLinks">
+        <a href="#about" class="nav-link">About</a>
+        <a href="#skills" class="nav-link">Skills</a>
+        <a href="#education" class="nav-link">Education</a>
+        <a href="#projects" class="nav-link">Projects</a>
+        <a href="#achievements" class="nav-link">Achievements</a>
+        <a href="#contact" class="nav-link">Contact</a>
+        <a href="#contact" class="nav-cta">Let's Talk</a>
+      </div>
+
+      <button class="nav-toggle" id="navToggle" aria-label="Toggle navigation menu">
+        <span></span>
+        <span></span>
+        <span></span>
+      </button>
+    </div>
+  </nav>
+  <div class="nav-overlay" id="navOverlay"></div>
+
+  <!-- ====== Hero Section ====== -->
+  <section class="hero section" id="hero">
+    <div class="container">
+      <div class="hero-content">
+        <div class="hero-badge">
+          <span class="status-dot"></span>
+          Available for opportunities
+        </div>
+
+        <h1 class="hero-title">
+          <span class="line">Hi, I'm</span>
+          <span class="line gradient-text">Sankalp Sharma</span>
+        </h1>
+
+        <p class="hero-description">
+          A passionate <strong>Software Developer</strong> & B.Tech CS student at GLA University, Mathura. 
+          I love building clean, efficient web applications and solving challenging DSA problems.
+        </p>
+
+        <div class="hero-actions">
+          <a href="#projects" class="btn-primary">
+            <span>View My Work</span>
+            <span>→</span>
+          </a>
+          <a href="#contact" class="btn-secondary">
+            <span>Get In Touch</span>
+          </a>
+        </div>
+
+        <div class="hero-stats">
+          <div class="hero-stat">
+            <div class="hero-stat-value" data-count="5">0</div>
+            <div class="hero-stat-label">Projects Completed</div>
+          </div>
+          <div class="hero-stat">
+            <div class="hero-stat-value" data-count="4">0</div>
+            <div class="hero-stat-label">Certifications</div>
+          </div>
+          <div class="hero-stat">
+            <div class="hero-stat-value" data-count="120">0</div>
+            <div class="hero-stat-label">LeetCode Problems</div>
+          </div>
+        </div>
+      </div>
+
+      <div class="hero-visual">
+        <div class="hero-code-window">
+          <div class="code-window-header">
+            <span class="code-dot red"></span>
+            <span class="code-dot yellow"></span>
+            <span class="code-dot green"></span>
+            <span class="code-window-title">developer.js</span>
+          </div>
+          <div class="code-window-body">
+            <div class="code-line"><span class="code-line-number">1</span><span class="code-keyword">const</span> <span class="code-variable">developer</span> <span class="code-bracket">=</span> <span class="code-bracket">{</span></div>
+            <div class="code-line"><span class="code-line-number">2</span>&nbsp;&nbsp;<span class="code-property">name</span><span class="code-bracket">:</span> <span class="code-string">"Sankalp Sharma"</span><span class="code-bracket">,</span></div>
+            <div class="code-line"><span class="code-line-number">3</span>&nbsp;&nbsp;<span class="code-property">role</span><span class="code-bracket">:</span> <span class="code-string">"Software Developer"</span><span class="code-bracket">,</span></div>
+            <div class="code-line"><span class="code-line-number">4</span>&nbsp;&nbsp;<span class="code-property">skills</span><span class="code-bracket">:</span> <span class="code-bracket">[</span></div>
+            <div class="code-line"><span class="code-line-number">5</span>&nbsp;&nbsp;&nbsp;&nbsp;<span class="code-string">"HTML/CSS"</span><span class="code-bracket">,</span> <span class="code-string">"JavaScript"</span><span class="code-bracket">,</span></div>
+            <div class="code-line"><span class="code-line-number">6</span>&nbsp;&nbsp;&nbsp;&nbsp;<span class="code-string">"Java"</span><span class="code-bracket">,</span> <span class="code-string">"React"</span></div>
+            <div class="code-line"><span class="code-line-number">7</span>&nbsp;&nbsp;<span class="code-bracket">],</span></div>
+            <div class="code-line"><span class="code-line-number">8</span>&nbsp;&nbsp;<span class="code-property">passion</span><span class="code-bracket">:</span> <span class="code-string">"Building things"</span></div>
+            <div class="code-line"><span class="code-line-number">9</span><span class="code-bracket">};</span></div>
+            <div class="code-line"><span class="code-line-number">10</span></div>
+            <div class="code-line"><span class="code-line-number">11</span><span class="code-function">console</span><span class="code-bracket">.</span><span class="code-function">log</span><span class="code-bracket">(</span><span class="code-string">"Let's build!"</span><span class="code-bracket">);</span><span class="code-cursor"></span></div>
+          </div>
+        </div>
+
+        <div class="floating-badge">
+          <span class="badge-icon">🌐</span> HTML/CSS
+        </div>
+        <div class="floating-badge">
+          <span class="badge-icon">⚡</span> JavaScript
+        </div>
+        <div class="floating-badge">
+          <span class="badge-icon">☕</span> Java
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ====== About Section ====== -->
+  <section class="about section" id="about">
+    <div class="container">
+      <div class="about-image-wrapper reveal">
+        <div class="about-image-card glass-card" style="cursor:default; transform:none;">
+          <img src="profile.png" alt="Sankalp Sharma" style="width: 100%; aspect-ratio: 4 / 5; border-radius: var(--radius-lg); object-fit: cover;" />
+          <div class="about-experience-badge">
+            <div class="exp-number">B.Tech</div>
+            <div class="exp-text">CS Student</div>
+          </div>
+        </div>
+      </div>
+
+      <div class="about-content reveal reveal-delay-1">
+        <span class="section-label">About Me</span>
+        <h2 class="section-title">Passionate about creating <span class="gradient-text">impactful software</span></h2>
+        
+        <div class="about-text">
+          <p>
+            Hi! I'm Sankalp Sharma, a B.Tech Computer Science student at GLA University, Mathura. 
+            I'm passionate about building clean, efficient, and user-friendly web applications 
+            using modern technologies like HTML, CSS, JavaScript, React, and Java.
+          </p>
+          <p>
+            I love solving DSA problems on LeetCode (120+ solved!) and continuously expanding my 
+            skill set. Whether it's crafting responsive frontends or tackling algorithmic challenges, 
+            I'm always eager to learn and grow as a developer.
+          </p>
+        </div>
+
+        <div class="about-highlights">
+          <div class="about-highlight-item">
+            <span class="about-highlight-icon">🎯</span>
+            <div>
+              <div class="about-highlight-title">Problem Solver</div>
+              <div class="about-highlight-desc">Breaking down complex problems into elegant solutions</div>
+            </div>
+          </div>
+          <div class="about-highlight-item">
+            <span class="about-highlight-icon">⚡</span>
+            <div>
+              <div class="about-highlight-title">Fast Learner</div>
+              <div class="about-highlight-desc">Quick to adapt to new technologies and frameworks</div>
+            </div>
+          </div>
+          <div class="about-highlight-item">
+            <span class="about-highlight-icon">🤝</span>
+            <div>
+              <div class="about-highlight-title">Team Player</div>
+              <div class="about-highlight-desc">Collaborative mindset with excellent communication</div>
+            </div>
+          </div>
+          <div class="about-highlight-item">
+            <span class="about-highlight-icon">🚀</span>
+            <div>
+              <div class="about-highlight-title">Quality Focused</div>
+              <div class="about-highlight-desc">Clean code, best practices, and thorough testing</div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ====== Skills Section ====== -->
+  <section class="skills section" id="skills">
+    <div class="container">
+      <span class="section-label reveal">Technical Skills</span>
+      <h2 class="section-title reveal reveal-delay-1">My <span class="gradient-text">tech stack</span></h2>
+      <p class="section-description reveal reveal-delay-1" style="color: var(--text-secondary); max-width: 600px; margin-bottom: var(--space-3xl);">
+        Technologies and tools I work with to build robust, scalable applications.
+      </p>
+
+      <div class="skills-grid">
+        <!-- Frontend -->
+        <div class="skill-category glass-card reveal reveal-delay-1">
+          <div class="skill-category-icon">🎨</div>
+          <h3 class="skill-category-title">Frontend</h3>
+          <p class="skill-category-desc">Building beautiful, responsive interfaces</p>
+          <div class="skill-tags">
+            <span class="skill-tag">HTML5</span>
+            <span class="skill-tag">CSS3</span>
+            <span class="skill-tag">JavaScript</span>
+            <span class="skill-tag">TypeScript</span>
+            <span class="skill-tag">React</span>
+            <span class="skill-tag">Responsive Design</span>
+          </div>
+        </div>
+
+        <!-- Backend -->
+        <div class="skill-category glass-card reveal reveal-delay-2">
+          <div class="skill-category-icon">⚙️</div>
+          <h3 class="skill-category-title">Backend</h3>
+          <p class="skill-category-desc">Server-side logic and API development</p>
+          <div class="skill-tags">
+            <span class="skill-tag">Java</span>
+            <span class="skill-tag">C/C++</span>
+            <span class="skill-tag">REST APIs</span>
+            <span class="skill-tag">SQL</span>
+            <span class="skill-tag">MySQL</span>
+            <span class="skill-tag">PostgreSQL</span>
+          </div>
+        </div>
+
+        <!-- Database & Tools -->
+        <div class="skill-category glass-card reveal reveal-delay-3">
+          <div class="skill-category-icon">🗄️</div>
+          <h3 class="skill-category-title">Database & Tools</h3>
+          <p class="skill-category-desc">Data management and developer tooling</p>
+          <div class="skill-tags">
+            <span class="skill-tag">MongoDB</span>
+            <span class="skill-tag">SQL</span>
+            <span class="skill-tag">Git</span>
+            <span class="skill-tag">GitHub</span>
+            <span class="skill-tag">VS Code</span>
+            <span class="skill-tag">npm</span>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ====== Education Section ====== -->
+  <section class="education section" id="education">
+    <div class="container">
+      <span class="section-label reveal">Education</span>
+      <h2 class="section-title reveal reveal-delay-1">My <span class="gradient-text">academic journey</span></h2>
+      <p class="section-description reveal reveal-delay-1" style="color: var(--text-secondary); max-width: 600px; margin-bottom: var(--space-3xl);">
+        The foundation that shapes my technical expertise and problem-solving abilities.
+      </p>
+
+      <div class="timeline">
+        <!-- Education Item 1 -->
+        <div class="timeline-item glass-card reveal reveal-delay-1">
+          <div class="timeline-dot"></div>
+          <span class="timeline-date">📅 2023 — Present</span>
+          <h3 class="timeline-title">Bachelor of Technology — Computer Science (B.Tech CS)</h3>
+          <p class="timeline-subtitle">GLA University, Mathura</p>
+          <p class="timeline-desc">
+            Pursuing B.Tech in Computer Science with a focus on software engineering, data structures, 
+            algorithms, and web development. Current CPI: <strong>7.04</strong>. Actively solving DSA problems and building real-world projects.
+          </p>
+          <div class="timeline-tags">
+            <span class="skill-tag">Data Structures</span>
+            <span class="skill-tag">Algorithms</span>
+            <span class="skill-tag">DBMS</span>
+            <span class="skill-tag">Web Development</span>
+            <span class="skill-tag">OOP</span>
+          </div>
+        </div>
+
+        <!-- Education Item 2 -->
+        <div class="timeline-item glass-card reveal reveal-delay-2">
+          <div class="timeline-dot"></div>
+          <span class="timeline-date">📅 12th — Senior Secondary</span>
+          <h3 class="timeline-title">Higher Secondary (XII) — Science</h3>
+          <p class="timeline-subtitle">R.S. Public School</p>
+          <p class="timeline-desc">
+            Completed senior secondary education with a focus on Mathematics, Physics, and Computer Science. 
+            Developed strong analytical thinking and early programming skills.
+          </p>
+          <div class="timeline-tags">
+            <span class="skill-tag">Mathematics</span>
+            <span class="skill-tag">Physics</span>
+            <span class="skill-tag">Computer Science</span>
+          </div>
+        </div>
+
+        <!-- Education Item 3 -->
+        <div class="timeline-item glass-card reveal reveal-delay-3">
+          <div class="timeline-dot"></div>
+          <span class="timeline-date">📅 10th — Secondary</span>
+          <h3 class="timeline-title">Secondary School (X)</h3>
+          <p class="timeline-subtitle">Shivalik School</p>
+          <p class="timeline-desc">
+            Built a strong academic foundation with excellence in Mathematics and Science. 
+            First exposure to programming and logical problem-solving.
+          </p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ====== Projects Section ====== -->
+  <section class="projects section" id="projects">
+    <div class="container">
+      <div class="projects-header">
+        <div>
+          <span class="section-label reveal">Featured Projects</span>
+          <h2 class="section-title reveal reveal-delay-1">Things I've <span class="gradient-text">built</span></h2>
+          <p class="section-description reveal reveal-delay-1" style="color: var(--text-secondary); max-width: 500px;">
+            A selection of projects that showcase my skills and passion for development.
+          </p>
+        </div>
+        <div class="project-filters reveal reveal-delay-2">
+          <button class="project-filter active" data-filter="all">All</button>
+          <button class="project-filter" data-filter="frontend">Frontend</button>
+          <button class="project-filter" data-filter="fullstack">Full Stack</button>
+          <button class="project-filter" data-filter="other">Other</button>
+        </div>
+      </div>
+
+      <div class="projects-grid">
+        <!-- Project 1: FitFlow -->
+        <div class="project-card glass-card reveal" data-category="fullstack">
+          <div class="project-card-image">
+            <div style="width:100%;height:100%;background:linear-gradient(135deg, #00b894 0%, #00cec9 50%, #0984e3 100%);display:flex;align-items:center;justify-content:center;font-size:3rem;">
+              🏋️
+            </div>
+            <div class="project-card-overlay">
+              <div class="project-card-overlay-actions">
+                <a href="#" class="project-link" target="_blank">Live Demo ↗</a>
+                <a href="#" class="project-link outline" target="_blank">Source Code</a>
+              </div>
+            </div>
+          </div>
+          <div class="project-card-body">
+            <div class="project-card-tags">
+              <span class="project-card-tag">HTML</span>
+              <span class="project-card-tag">•</span>
+              <span class="project-card-tag">CSS</span>
+              <span class="project-card-tag">•</span>
+              <span class="project-card-tag">JavaScript</span>
+            </div>
+            <h3 class="project-card-title">FitFlow — Sports Management Website</h3>
+            <p class="project-card-desc">
+              A comprehensive sports management platform for organizing events, tracking 
+              athlete performance, managing teams, and scheduling sports activities.
+            </p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ====== Achievements Section ====== -->
+  <section class="achievements section" id="achievements">
+    <div class="container">
+      <span class="section-label reveal">Achievements</span>
+      <h2 class="section-title reveal reveal-delay-1">Milestones & <span class="gradient-text">recognition</span></h2>
+      <p class="section-description reveal reveal-delay-1" style="color: var(--text-secondary); max-width: 600px; margin-bottom: var(--space-3xl);">
+        Highlights from competitions, contributions, and professional accomplishments.
+      </p>
+
+      <div class="achievements-grid">
+        <div class="achievement-card glass-card reveal">
+          <span class="achievement-icon">💻</span>
+          <h3 class="achievement-title">120+ LeetCode Problems</h3>
+          <p class="achievement-desc">Solved over 120 Data Structures & Algorithms problems on LeetCode, sharpening problem-solving skills</p>
+          <span class="achievement-year">Ongoing</span>
+        </div>
+
+        <div class="achievement-card glass-card reveal reveal-delay-1">
+          <span class="achievement-icon">🏋️</span>
+          <h3 class="achievement-title">FitFlow Project</h3>
+          <p class="achievement-desc">Built a complete sports management website from scratch using HTML, CSS, and JavaScript</p>
+          <span class="achievement-year">2024</span>
+        </div>
+
+        <div class="achievement-card glass-card reveal reveal-delay-2">
+          <span class="achievement-icon">🎓</span>
+          <h3 class="achievement-title">B.Tech CS — GLA University</h3>
+          <p class="achievement-desc">Pursuing Computer Science at GLA University, Mathura with strong academics</p>
+          <span class="achievement-year">2021 — Present</span>
+        </div>
+
+        <div class="achievement-card glass-card reveal reveal-delay-3">
+          <span class="achievement-icon">📜</span>
+          <h3 class="achievement-title">4 Certifications Earned</h3>
+          <p class="achievement-desc">Certified in HTML, CSS, JavaScript, and Java Basics — building a strong technical foundation</p>
+          <span class="achievement-year">2023 — 2024</span>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ====== Certifications Section ====== -->
+  <section class="certifications section" id="certifications">
+    <div class="container">
+      <span class="section-label reveal">Certifications</span>
+      <h2 class="section-title reveal reveal-delay-1">Professional <span class="gradient-text">credentials</span></h2>
+      <p class="section-description reveal reveal-delay-1" style="color: var(--text-secondary); max-width: 600px; margin-bottom: var(--space-3xl);">
+        Industry-recognized certifications that validate my technical expertise.
+      </p>
+
+      <div class="certifications-grid">
+        <div class="cert-card glass-card reveal">
+          <div class="cert-badge">🌐</div>
+          <div class="cert-info">
+            <h3 class="cert-title">HTML Certification</h3>
+            <p class="cert-issuer">Certified Web Development</p>
+            <p class="cert-date">Completed</p>
+          </div>
+        </div>
+
+        <div class="cert-card glass-card reveal reveal-delay-1">
+          <div class="cert-badge">🎨</div>
+          <div class="cert-info">
+            <h3 class="cert-title">CSS Certification</h3>
+            <p class="cert-issuer">Certified Web Styling</p>
+            <p class="cert-date">Completed</p>
+          </div>
+        </div>
+
+        <div class="cert-card glass-card reveal reveal-delay-2">
+          <div class="cert-badge">⚡</div>
+          <div class="cert-info">
+            <h3 class="cert-title">JavaScript Certification</h3>
+            <p class="cert-issuer">Certified JS Development</p>
+            <p class="cert-date">Completed</p>
+          </div>
+        </div>
+
+        <div class="cert-card glass-card reveal reveal-delay-3">
+          <div class="cert-badge">☕</div>
+          <div class="cert-info">
+            <h3 class="cert-title">Java Basic Certification</h3>
+            <p class="cert-issuer">Certified Java Programming</p>
+            <p class="cert-date">Completed</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ====== Contact Section ====== -->
+  <section class="contact section" id="contact">
+    <div class="container">
+      <div class="contact-info reveal">
+        <span class="section-label">Get In Touch</span>
+        <h2 class="section-title">Let's work <span class="gradient-text">together</span></h2>
+        <p class="contact-description">
+          I'm always open to discussing new projects, creative ideas, or opportunities 
+          to be part of something amazing. Feel free to reach out!
+        </p>
+
+        <div class="contact-channels">
+          <div class="contact-channel">
+            <div class="contact-channel-icon">📧</div>
+            <div>
+              <div class="contact-channel-label">Email</div>
+              <div class="contact-channel-value">sankalpsharma277@gmail.com</div>
+            </div>
+          </div>
+          <div class="contact-channel">
+            <div class="contact-channel-icon">📍</div>
+            <div>
+              <div class="contact-channel-label">Location</div>
+              <div class="contact-channel-value">Mathura, India</div>
+            </div>
+          </div>
+          <div class="contact-channel">
+            <div class="contact-channel-icon">📱</div>
+            <div>
+              <div class="contact-channel-label">Phone</div>
+              <div class="contact-channel-value">+91 95488 56385</div>
+            </div>
+          </div>
+        </div>
+
+        <div class="social-links">
+          <a href="https://github.com/sankalpsharma277" class="social-link" target="_blank" rel="noopener noreferrer" aria-label="GitHub profile">
+            <svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor"><path d="M12 0c-6.626 0-12 5.373-12 12 0 5.302 3.438 9.8 8.207 11.387.599.111.793-.261.793-.577v-2.234c-3.338.726-4.033-1.416-4.033-1.416-.546-1.387-1.333-1.756-1.333-1.756-1.089-.745.083-.729.083-.729 1.205.084 1.839 1.237 1.839 1.237 1.07 1.834 2.807 1.304 3.492.997.107-.775.418-1.305.762-1.604-2.665-.305-5.467-1.334-5.467-5.931 0-1.311.469-2.381 1.236-3.221-.124-.303-.535-1.524.117-3.176 0 0 1.008-.322 3.301 1.23.957-.266 1.983-.399 3.003-.404 1.02.005 2.047.138 3.006.404 2.291-1.552 3.297-1.23 3.297-1.23.653 1.653.242 2.874.118 3.176.77.84 1.235 1.911 1.235 3.221 0 4.609-2.807 5.624-5.479 5.921.43.372.823 1.102.823 2.222v3.293c0 .319.192.694.801.576 4.765-1.589 8.199-6.086 8.199-11.386 0-6.627-5.373-12-12-12z"/></svg>
+          </a>
+          <a href="https://linkedin.com/in/sankalp-sharma-8260a2315/" class="social-link" target="_blank" rel="noopener noreferrer" aria-label="LinkedIn profile">
+            <svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor"><path d="M20.447 20.452h-3.554v-5.569c0-1.328-.027-3.037-1.852-3.037-1.853 0-2.136 1.445-2.136 2.939v5.667H9.351V9h3.414v1.561h.046c.477-.9 1.637-1.85 3.37-1.85 3.601 0 4.267 2.37 4.267 5.455v6.286zM5.337 7.433c-1.144 0-2.063-.926-2.063-2.065 0-1.138.92-2.063 2.063-2.063 1.14 0 2.064.925 2.064 2.063 0 1.139-.925 2.065-2.064 2.065zm1.782 13.019H3.555V9h3.564v11.452zM22.225 0H1.771C.792 0 0 .774 0 1.729v20.542C0 23.227.792 24 1.771 24h20.451C23.2 24 24 23.227 24 22.271V1.729C24 .774 23.2 0 22.222 0h.003z"/></svg>
+          </a>
+          <a href="https://leetcode.com/u/Sankalp_Sharma277/" class="social-link" target="_blank" rel="noopener noreferrer" aria-label="LeetCode profile" style="font-weight: bold; font-size: 0.85rem; font-family: var(--font-mono);">
+            LC
+          </a>
+        </div>
+      </div>
+
+      <div class="contact-form-wrapper glass-card reveal reveal-delay-1">
+        <form class="contact-form" id="contactForm">
+          <h3 style="font-size: var(--fs-xl); font-weight: var(--fw-semibold); margin-bottom: var(--space-sm);">Send me a message</h3>
+          <p style="font-size: var(--fs-sm); color: var(--text-muted); margin-bottom: var(--space-lg);">Fill out the form and I'll get back to you as soon as possible.</p>
+          
+          <div class="form-row">
+            <div class="form-group">
+              <label for="name">Your Name</label>
+              <input type="text" id="name" class="form-input" placeholder="John Doe" required />
+            </div>
+            <div class="form-group">
+              <label for="email">Your Email</label>
+              <input type="email" id="email" class="form-input" placeholder="john@example.com" required />
+            </div>
+          </div>
+
+          <div class="form-group">
+            <label for="subject">Subject</label>
+            <input type="text" id="subject" class="form-input" placeholder="Project Collaboration" />
+          </div>
+
+          <div class="form-group">
+            <label for="message">Message</label>
+            <textarea id="message" class="form-textarea" placeholder="Tell me about your project or idea..." required></textarea>
+          </div>
+
+          <button type="submit" class="form-submit">
+            Send Message →
+          </button>
+        </form>
+      </div>
+    </div>
+  </section>
+
+  <!-- ====== Footer ====== -->
+  <footer class="footer">
+    <div class="container">
+      <p class="footer-text">© 2025 Sankalp Sharma. Crafted with ❤️ and lots of ☕</p>
+      <div class="footer-links">
+        <a href="#hero" class="footer-link">Home</a>
+        <a href="#projects" class="footer-link">Projects</a>
+        <a href="#contact" class="footer-link">Contact</a>
+      </div>
+    </div>
+  </footer>
+
+  <!-- ====== JavaScript ====== -->
+  <script src="script.js"></script>
+</body>
+</html>
